@@ -1,0 +1,9 @@
+project: savantenvs/Fields2Cover
+target: fuzz_parser_gml
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_parser_gml/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_parser_gml
+    libfuzzer: true
+    timeout: 10

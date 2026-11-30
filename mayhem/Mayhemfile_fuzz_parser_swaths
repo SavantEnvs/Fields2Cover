@@ -1,0 +1,9 @@
+project: savantenvs/Fields2Cover
+target: fuzz_parser_swaths
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_parser_swaths/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_parser_swaths
+    libfuzzer: true
+    timeout: 10
